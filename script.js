@@ -1,10 +1,39 @@
 const games = [
-    {"id": "slope", "title": "Slope", "thumbnail": "https://picsum.photos/seed/slope/400/300", "url": "https://example.com/games/slope", "category": "Arcade"},
-    {"id": "tunnel-rush", "title": "Tunnel Rush", "thumbnail": "https://picsum.photos/seed/tunnel/400/300", "url": "https://example.com/games/tunnel-rush", "category": "Action"},
-    {"id": "minecraft-classic", "title": "Minecraft Classic", "thumbnail": "https://picsum.photos/seed/minecraft/400/300", "url": "https://classic.minecraft.net/", "category": "Sandbox"},
-    {"id": "retro-bowl", "title": "Retro Bowl", "thumbnail": "https://picsum.photos/seed/retrobowl/400/300", "url": "https://example.com/games/retro-bowl", "category": "Sports"},
-    {"id": "drift-hunters", "title": "Drift Hunters", "thumbnail": "https://picsum.photos/seed/drift/400/300", "url": "https://example.com/games/drift-hunters", "category": "Racing"},
-    {"id": "eggy-car", "title": "Eggy Car", "thumbnail": "https://picsum.photos/seed/eggy/400/300", "url": "https://example.com/games/eggy-car", "category": "Arcade"}
+    {
+        "id": "pokerogue",
+        "title": "PokéRogue",
+        "thumbnail": "https://picsum.photos/seed/pokerogue/400/300",
+        "url": "https://playpokerogue.com/play/",
+        "category": "Adventure"
+    },
+    {
+        "id": "retro-bowl",
+        "title": "Retro Bowl",
+        "thumbnail": "https://picsum.photos/seed/retrobowl/400/300",
+        "url": "https://freegamesunblocked76.github.io/retro-bowl/",
+        "category": "Sports"
+    },
+    {
+        "id": "polytrack-msn",
+        "title": "PolyTrack",
+        "thumbnail": "https://picsum.photos/seed/polytrack/400/300",
+        "url": "https://crazygames.cdn.msnfun.com/9n02lr0qrbm2/v7/index.html?msstart_sdk_init=eyJwYXJlbnRPcmlnaW4iOiJodHRwczovL3d3dy5tc24uY29tIiwiY2xpZW50SWQiOiIwNkI4ODAyMjA5N0Y2NEM1MkVCQjkzODAwOERFNjU1MSIsImxvY2FsZSI6ImVzLWFyIiwiZW50cnlQb2ludElkIjoiIiwic3dpdGNoR2FtZVBheWxvYWQiOnsic3dpdGNoZWRUbyI6IjluMDJscjBxcmJtMiIsInZhbHVlIjp7fX19",
+        "category": "Racing"
+    },
+    {
+        "id": "subway-surfers",
+        "title": "Subway Surfers",
+        "thumbnail": "https://picsum.photos/seed/subwaysurfers/400/300",
+        "url": "https://crazygames.cdn.msnfun.com/9nm5764dbppg/v8/index.html?msstart_sdk_init=eyJwYXJlbnRPcmlnaW4iOiJodHRwczovL3d3dy5tc24uY29tIiwiY2xpZW50SWQiOiIwNkI4ODAyMjA5N0Y2NEM1MkVCQjkzODAwOERFNjU1MSIsImxvY2FsZSI6ImVzLWFyIiwiZW50cnlQb2ludElkIjoiIiwic3dpdGNoR2FtZVBheWxvYWQiOnsic3dpdGNoZWRUbyI6IjlubTU3NjRkYnBwZyIsInZhbHVlIjp7fX19",
+        "category": "Action"
+    },
+    {
+        "id": "kour-io",
+        "title": "Kour.io",
+        "thumbnail": "https://picsum.photos/seed/kourio/400/300",
+        "url": "https://kour.io/?msn=true&msstart_sdk_init=eyJwYXJlbnRPcmlnaW4iOiJodHRwczovL3d3dy5tc24uY29tIiwiY2xpZW50SWQiOiIwNkI4ODAyMjA5N0Y2NEM1MkVCQjkzODAwOERFNjU1MSIsImxvY2FsZSI6ImVzLWFyIiwiZW50cnlQb2ludElkIjoiIiwic3dpdGNoR2FtZVBheWxvYWQiOnsic3dpdGNoZWRUbyI6IjluMG53ZjRoYmI3tCIsInZhbHVlIjp7fX19",
+        "category": "FPS"
+    }
 ];
 
 let currentSearch = '';
@@ -51,6 +80,15 @@ function handleSearch(val) {
 function renderGames() {
     const grid = document.getElementById('game-grid');
     if (!grid) return;
+
+    const hero = document.getElementById('hero-section');
+    if (hero) {
+        if (games.length === 0) {
+            hero.classList.add('hidden');
+        } else {
+            hero.classList.toggle('hidden', currentCategory !== 'All' || currentSearch !== '');
+        }
+    }
 
     const filtered = games.filter(g => {
         const matchesSearch = g.title.toLowerCase().includes(currentSearch.toLowerCase());
@@ -103,7 +141,14 @@ function openGame(id) {
     document.getElementById('player-game-title').innerText = game.title;
     document.getElementById('player-game-category').innerText = game.category;
     document.getElementById('iframe-container').innerHTML = `
-        <iframe src="${game.url}" class="w-full h-full border-none" referrerPolicy="no-referrer"></iframe>
+        <iframe 
+            src="${game.url}" 
+            class="w-full h-full border-none" 
+            allow="autoplay; fullscreen; camera; focus-without-user-activation *; monetization; gamepad; keyboard-map *; xr-spatial-tracking; clipboard-write; web-share; accelerometer; magnetometer; gyroscope; display-capture"
+            sandbox="allow-forms allow-modals allow-orientation-lock allow-pointer-lock allow-popups allow-popups-to-escape-sandbox allow-presentation allow-scripts allow-same-origin allow-downloads"
+            referrerPolicy="no-referrer"
+            allowfullscreen
+        ></iframe>
         <div class="absolute inset-0 pointer-events-none shadow-[inset_0_0_120px_rgba(0,0,0,0.8)]"></div>
     `;
     
@@ -120,7 +165,9 @@ function showGallery() {
 }
 
 function launchFeatured() {
-    openGame(games[0].id);
+    if (games.length > 0) {
+        openGame(games[0].id);
+    }
 }
 
 function resetFilters() {
