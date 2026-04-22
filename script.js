@@ -1,12 +1,5 @@
 const games = [
     {
-        "id": "pokerogue",
-        "title": "PokéRogue",
-        "thumbnail": "https://picsum.photos/seed/pokerogue/400/300",
-        "url": "https://playpokerogue.com/play/",
-        "category": "Adventure"
-    },
-    {
         "id": "retro-bowl",
         "title": "Retro Bowl",
         "thumbnail": "https://picsum.photos/seed/retrobowl/400/300",
@@ -14,25 +7,81 @@ const games = [
         "category": "Sports"
     },
     {
-        "id": "polytrack-msn",
-        "title": "PolyTrack",
-        "thumbnail": "https://picsum.photos/seed/polytrack/400/300",
-        "url": "https://crazygames.cdn.msnfun.com/9n02lr0qrbm2/v7/index.html?msstart_sdk_init=eyJwYXJlbnRPcmlnaW4iOiJodHRwczovL3d3dy5tc24uY29tIiwiY2xpZW50SWQiOiIwNkI4ODAyMjA5N0Y2NEM1MkVCQjkzODAwOERFNjU1MSIsImxvY2FsZSI6ImVzLWFyIiwiZW50cnlQb2ludElkIjoiIiwic3dpdGNoR2FtZVBheWxvYWQiOnsic3dpdGNoZWRUbyI6IjluMDJscjBxcmJtMiIsInZhbHVlIjp7fX19",
-        "category": "Racing"
-    },
-    {
-        "id": "subway-surfers",
-        "title": "Subway Surfers",
-        "thumbnail": "https://picsum.photos/seed/subwaysurfers/400/300",
-        "url": "https://crazygames.cdn.msnfun.com/9nm5764dbppg/v8/index.html?msstart_sdk_init=eyJwYXJlbnRPcmlnaW4iOiJodHRwczovL3d3dy5tc24uY29tIiwiY2xpZW50SWQiOiIwNkI4ODAyMjA5N0Y2NEM1MkVCQjkzODAwOERFNjU1MSIsImxvY2FsZSI6ImVzLWFyIiwiZW50cnlQb2ludElkIjoiIiwic3dpdGNoR2FtZVBheWxvYWQiOnsic3dpdGNoZWRUbyI6IjlubTU3NjRkYnBwZyIsInZhbHVlIjp7fX19",
-        "category": "Action"
-    },
-    {
         "id": "kour-io",
         "title": "Kour.io",
         "thumbnail": "https://picsum.photos/seed/kourio/400/300",
         "url": "https://kour.io/?msn=true&msstart_sdk_init=eyJwYXJlbnRPcmlnaW4iOiJodHRwczovL3d3dy5tc24uY29tIiwiY2xpZW50SWQiOiIwNkI4ODAyMjA5N0Y2NEM1MkVCQjkzODAwOERFNjU1MSIsImxvY2FsZSI6ImVzLWFyIiwiZW50cnlQb2ludElkIjoiIiwic3dpdGNoR2FtZVBheWxvYWQiOnsic3dpdGNoZWRUbyI6IjluMG53ZjRoYmI3tCIsInZhbHVlIjp7fX19",
         "category": "FPS"
+    },
+    {
+        "id": "polytrack-new",
+        "title": "PolyTrack",
+        "thumbnail": "https://picsum.photos/seed/polytrack/400/300",
+        "url": "https://crazygames.cdn.msnfun.com/9n02lr0qrbm2/v7/index.html?msstart_sdk_init=eyJwYXJlbnRPcmlnaW4iOiJodHRwczovL3d3dy5tc24uY29tIiwiY2xpZW50SWQiOiIwNkI4ODAyMjA5N0Y2NEM1MkVCQjkzODAwOERFNjU1MSIsImxvY2FsZSI6ImVzLW14IiwiZW50cnlQb2ludElkIjoiaHBtc24iLCJzd2l0Y2hHYW1lUGF5bG9hZCI6eyJzd2l0Y2hlZFRvIjoiOW4wMmxyMHFyYm0yIiwidmFsdWUiOnt9fX0",
+        "category": "Racing"
+    },
+    {
+        "id": "basket-random",
+        "title": "Basket Random",
+        "thumbnail": "https://picsum.photos/seed/basketrandom/400/300",
+        "url": "https://basketrandom.pro/game/basket-random/?key=y8&value=default",
+        "category": "Sports"
+    },
+    {
+        "id": "drift-boss",
+        "title": "Drift Boss",
+        "thumbnail": "https://picsum.photos/seed/driftboss/400/300",
+        "url": "https://storage.y8.com/y8-studio/html5/common/drift_boss_v3/?key=8465263&value=238115",
+        "category": "Racing"
+    },
+    {
+        "id": "bitlife",
+        "title": "BitLife",
+        "thumbnail": "https://picsum.photos/seed/bitlife/400/300",
+        "url": "https://1727859.github.io/cyanidegames/bitlife/index.html",
+        "category": "Simulation"
+    },
+    {
+        "id": "moto-x3m",
+        "title": "Moto X3M",
+        "thumbnail": "https://picsum.photos/seed/motox3m/400/300",
+        "url": "https://storage.y8.com/y8-studio/html5/madpuffers/MotoX3M_3_new/?key=2365427&value=121653",
+        "category": "Racing"
+    },
+    {
+        "id": "soccer-random",
+        "title": "Soccer Random",
+        "thumbnail": "https://picsum.photos/seed/soccerrandom/400/300",
+        "url": "https://html5.gamedistribution.com/rvvASMiM/308d826f20034d7b972f25258c8d0a44/index.html?gd_sdk_referrer_url=https%3A%2F%2Fes.y8.com%2Fgames%2Fsoccer_random&key=y8&value=default&gd_zone_config=eyJwYXJlbnRVUkwiOiJodHRwczovL2VzLnk4LmNvbS9nYW1lcy9zb2NjZXJfcmFuZG9tIiwicGFyZW50RG9tYWluIjoiZXMueTguY29tIiwidG9wRG9tYWluIjoiZXMueTguY29tIiwiaGFzSW1wcmVzc2lvbiI6ZmFsc2UsImxvYWRlckVuYWJsZWQiOnRydWUsImhvc3QiOiJodG1sNS5nYW1lZGlzdHJpYnV0aW9uLmNvbSIsInZlcnNpb24iOiIxLjUuMTgifQ%253D%253D",
+        "category": "Sports"
+    },
+    {
+        "id": "superfighters",
+        "title": "Superfighters",
+        "thumbnail": "https://picsum.photos/seed/superfighters/400/300",
+        "url": "https://html5.gamedistribution.com/rvvASMiM/a7a878d376bf4223adc51d2ba04fb77c/index.html?gd_sdk_referrer_url=https%3A%2F%2Fes.y8.com%2Fgames%2Fsuperfighters&key=y8&value=default&gd_zone_config=eyJwYXJlbnRVUkwiOiJodHRwczovL2VzLnk4LmNvbS9nYW1lcy9zdXBlcmZpZ2h0ZXJzIiwicGFyZW50RG9tYWluIjoiZXMueTguY29tIiwidG9wRG9tYWluIjoiZXMueTguY29tIiwiaGFzSW1wcmVzc2lvbiI6ZmFsc2UsImxvYWRlckVuYWJsZWQiOnRydWUsImhvc3QiOiJodG1sNS5nYW1lZGlzdHJpYnV0aW9uLmNvbSIsInZlcnNpb24iOiIxLjUuMTgifQ%253D%253D",
+        "category": "Action"
+    },
+    {
+        "id": "death-run",
+        "title": "Death Run",
+        "thumbnail": "https://picsum.photos/seed/deathrun/400/300",
+        "url": "https://storage.y8.com/y8-studio/unity_webgl/bitlaslt/death_run_wasm_v1/?key=y8&ratio_tolerant=true&value=default",
+        "category": "Action"
+    },
+    {
+        "id": "rally-point-2",
+        "title": "Rally Point 2",
+        "thumbnail": "https://picsum.photos/seed/rallypoint2/400/300",
+        "url": "https://html5.gamedistribution.com/rvvASMiM/7b4823bb11e04e2391c07fc53c5c4924/index.html?gd_sdk_referrer_url=https%3A%2F%2Fes.y8.com%2Fgames%2Frally_point_2_&key=y8&value=default&gd_zone_config=eyJwYXJlbnRVUkwiOiJodHRwczovL2VzLnk4LmNvbS9nYW1lcy9yYWxseV9wb2ludF8yXyIsInBhcmVudERvbWFpbiI6ImVzLnk4LmNvbSIsInRvcERvbWFpbiI6ImVzLnk4LmNvbSIsImhhc0ltcHJlc3Npb24iOmZhbHNlLCJsb2FkZXJFbmFibGVkIjp0cnVlLCJob3N0IjoiaHRtbDUuZ2FtZWRpc3RyaWJ1dGlvbi5jb20iLCJ2ZXJzaW9uIjoiMS41LjE4In0%3D",
+        "category": "Racing"
+    },
+    {
+        "id": "fnaf-epstein-3",
+        "title": "Five Nights at Epstein's 3",
+        "thumbnail": "https://picsum.photos/seed/fnafep3/400/300",
+        "url": "https://www.archive.play-games.com/games/FNAF/five-nights-at-epsteins/3/index.html",
+        "category": "Horror"
     }
 ];
 
