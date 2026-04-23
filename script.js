@@ -14,13 +14,6 @@ const games = [
         "category": "FPS"
     },
     {
-        "id": "polytrack-new",
-        "title": "PolyTrack",
-        "thumbnail": "https://picsum.photos/seed/polytrack/400/300",
-        "url": "https://crazygames.cdn.msnfun.com/9n02lr0qrbm2/v7/index.html?msstart_sdk_init=eyJwYXJlbnRPcmlnaW4iOiJodHRwczovL3d3dy5tc24uY29tIiwiY2xpZW50SWQiOiIwNkI4ODAyMjA5N0Y2NEM1MkVCQjkzODAwOERFNjU1MSIsImxvY2FsZSI6ImVzLW14IiwiZW50cnlQb2ludElkIjoiaHBtc24iLCJzd2l0Y2hHYW1lUGF5bG9hZCI6eyJzd2l0Y2hlZFRvIjoiOW4wMmxyMHFyYm0yIiwidmFsdWUiOnt9fX0",
-        "category": "Racing"
-    },
-    {
         "id": "basket-random",
         "title": "Basket Random",
         "thumbnail": "https://picsum.photos/seed/basketrandom/400/300",
@@ -82,6 +75,76 @@ const games = [
         "thumbnail": "https://picsum.photos/seed/fnafep3/400/300",
         "url": "https://www.archive.play-games.com/games/FNAF/five-nights-at-epsteins/3/index.html",
         "category": "Horror"
+    },
+    {
+        "id": "smash-karts-unblocked",
+        "title": "Smash Karts",
+        "thumbnail": "https://picsum.photos/seed/smashkarts/400/300",
+        "url": "https://unblocked-games.org/game/smash-karts.embed",
+        "category": "Racing"
+    },
+    {
+        "id": "snake-io",
+        "title": "Snake.io",
+        "thumbnail": "https://picsum.photos/seed/snakeio/400/300",
+        "url": "https://unblocked-games.org/games/snake-io",
+        "category": "IO"
+    },
+    {
+        "id": "moto-x3m-pool-party",
+        "title": "Moto X3M Pool Party",
+        "thumbnail": "https://picsum.photos/seed/motox3mpool/400/300",
+        "url": "https://html5.gamedistribution.com/f804d079d19f44d3b951ead4588e974a/?gd_sdk_referrer_url=https://unblocked-games.org/moto-x3m-pool-party/",
+        "category": "Racing"
+    },
+    {
+        "id": "granny",
+        "title": "Granny",
+        "thumbnail": "https://picsum.photos/seed/granny/400/300",
+        "url": "https://db.duckmath.org/html/granny/index.html",
+        "category": "Horror"
+    },
+    {
+        "id": "pokemon-red",
+        "title": "Pokémon Red",
+        "thumbnail": "https://picsum.photos/seed/pokemonred/400/300",
+        "url": "https://maddox05.github.io/gba_emu/launcher.html#pokemonred",
+        "category": "Adventure"
+    },
+    {
+        "id": "baldis-basics",
+        "title": "Baldi's Basics",
+        "thumbnail": "https://picsum.photos/seed/baldi/400/300",
+        "url": "https://db2.duckmath.org/2026/more/baldis-basics/pre.html",
+        "category": "Horror"
+    },
+    {
+        "id": "1v1-lol",
+        "title": "1v1.LOL",
+        "thumbnail": "https://picsum.photos/seed/1v1lol/400/300",
+        "url": "https://db.duckmath.org/html/1v1lol/index.html",
+        "category": "Action"
+    },
+    {
+        "id": "race-survival",
+        "title": "Race Survival: Arena King",
+        "thumbnail": "https://picsum.photos/seed/racesurvival/400/300",
+        "url": "https://db.duckmath.org/html/race_survival_arena_king/index.html",
+        "category": "Racing"
+    },
+    {
+        "id": "minecraft-classic",
+        "title": "Minecraft",
+        "thumbnail": "https://picsum.photos/seed/minecraft/400/300",
+        "url": "https://db.duckmath.org/html/minecraft/index.html",
+        "category": "Adventure"
+    },
+    {
+        "id": "super-mario-64",
+        "title": "Super Mario 64",
+        "thumbnail": "https://picsum.photos/seed/sm64/400/300",
+        "url": "https://db.duckmath.org/html/super_mario_64/index.html",
+        "category": "Adventure"
     }
 ];
 
